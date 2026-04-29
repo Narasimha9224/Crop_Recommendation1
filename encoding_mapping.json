@@ -1,0 +1,72 @@
+{
+  "manual_mapping": {
+    "cotton": 0,
+    "groundnut": 1,
+    "maize": 2,
+    "millets": 3,
+    "onion": 4,
+    "potato": 5,
+    "rice": 6,
+    "soybean": 7,
+    "sugarcane": 8,
+    "sunflower": 9,
+    "tomato": 10,
+    "wheat": 11
+  },
+  "labelencoder_classes": [
+    "cotton",
+    "groundnut",
+    "maize",
+    "millets",
+    "onion",
+    "potato",
+    "rice",
+    "soybean",
+    "sugarcane",
+    "sunflower",
+    "tomato",
+    "wheat"
+  ],
+  "custom_mapping": {
+    "rice": 10,
+    "maize": 20,
+    "chickpea": 30,
+    "kidneybeans": 40,
+    "pigeonpeas": 50,
+    "mothbeans": 60,
+    "mungbean": 70,
+    "blackgram": 80,
+    "lentil": 90,
+    "pomegranate": 100,
+    "banana": 110,
+    "mango": 120
+  },
+  "frequency_mapping": {
+    "rice": 0.08333333333333333,
+    "wheat": 0.08333333333333333,
+    "maize": 0.08333333333333333,
+    "cotton": 0.08333333333333333,
+    "sugarcane": 0.08333333333333333,
+    "tomato": 0.08333333333333333,
+    "potato": 0.08333333333333333,
+    "onion": 0.08333333333333333,
+    "groundnut": 0.08333333333333333,
+    "soybean": 0.08333333333333333,
+    "millets": 0.08333333333333333,
+    "sunflower": 0.08333333333333333
+  },
+  "hash_mapping": {
+    "rice": 32,
+    "wheat": 81,
+    "maize": 6,
+    "cotton": 72,
+    "sugarcane": 70,
+    "tomato": 47,
+    "potato": 2,
+    "onion": 13,
+    "groundnut": 2,
+    "soybean": 7,
+    "millets": 90,
+    "sunflower": 27
+  }
+}
